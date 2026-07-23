@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\music.ico" />
+    <None Remove="Resources\play_pause.ico" />
+    <None Remove="Resources\skip_next.ico" />
+    <None Remove="Resources\skip_prev.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\music.ico" />
+    <EmbeddedResource Include="Resources\play_pause.ico" />
+    <EmbeddedResource Include="Resources\skip_next.ico" />
+    <EmbeddedResource Include="Resources\skip_prev.ico" />
+  </ItemGroup>
+
+</Project>
